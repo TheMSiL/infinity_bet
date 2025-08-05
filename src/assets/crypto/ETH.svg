@@ -1,0 +1,16 @@
+<svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="ETH" clip-path="url(#clip0_1_27569)">
+<path id="Vector" d="M22 44C34.1503 44 44 34.1503 44 22C44 9.84974 34.1503 0 22 0C9.84974 0 0 9.84974 0 22C0 34.1503 9.84974 44 22 44Z" fill="#363E4A"/>
+<path id="Vector_2" d="M21.9328 8.80005L21.7578 9.39452V26.6431L21.9328 26.8177L29.9393 22.0851L21.9328 8.80005Z" fill="white"/>
+<path id="Vector_3" d="M21.9363 8.80005L13.9297 22.0851L21.9363 26.8177V18.4457V8.80005Z" fill="#DFDFDF"/>
+<path id="Vector_4" d="M21.9346 28.3338L21.8359 28.454V34.5983L21.9346 34.8862L29.9459 23.6035L21.9346 28.3338Z" fill="white"/>
+<path id="Vector_5" d="M21.9363 34.8862V28.3338L13.9297 23.6035L21.9363 34.8862Z" fill="#DFDFDF"/>
+<path id="Vector_6" d="M21.9375 26.8178L29.944 22.0851L21.9375 18.4458V26.8178Z" fill="#DDDDDD"/>
+<path id="Vector_7" d="M13.9297 22.0851L21.9363 26.8178V18.4458L13.9297 22.0851Z" fill="#CFCFCF"/>
+</g>
+<defs>
+<clipPath id="clip0_1_27569">
+<rect width="44" height="44" fill="white"/>
+</clipPath>
+</defs>
+</svg>

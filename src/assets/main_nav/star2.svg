@@ -1,0 +1,22 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Online casinos icon" clip-path="url(#clip0_1_601)">
+<g id="Star 2" filter="url(#filter0_d_1_601)">
+<path d="M11.2069 2.82999C11.4689 2.12235 12.5311 2.12234 12.7931 2.82999L14.6787 7.92235C14.7942 8.23427 15.1032 8.44579 15.4537 8.4529L21.1766 8.56897C21.9719 8.5851 22.3001 9.53689 21.6668 9.99037L17.1093 13.2537C16.8301 13.4536 16.7121 13.7958 16.8133 14.1121L18.4646 19.2762C18.694 19.9938 17.8347 20.5821 17.1813 20.1547L12.479 17.0792C12.191 16.8908 11.809 16.8908 11.521 17.0792L6.81871 20.1547C6.16527 20.5821 5.30598 19.9939 5.53544 19.2762L7.18674 14.1121C7.28789 13.7958 7.16987 13.4536 6.89071 13.2537L2.33323 9.99037C1.69992 9.53689 2.02814 8.5851 2.82339 8.56897L8.54625 8.4529C8.89679 8.44579 9.20578 8.23428 9.32128 7.92235L11.2069 2.82999Z" fill="#FF614C"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_1_601" x="-2" y="2.29926" width="28" height="26" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_601"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_601" result="shape"/>
+</filter>
+<clipPath id="clip0_1_601">
+<rect width="24" height="24" fill="white"/>
+</clipPath>
+</defs>
+</svg>
